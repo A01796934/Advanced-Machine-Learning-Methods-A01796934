@@ -1,0 +1,8 @@
+asl_data/
+cifar10_data/
+data/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+*.zip
+*.tar.gz
